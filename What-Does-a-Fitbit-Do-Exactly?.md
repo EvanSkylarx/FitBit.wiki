@@ -3,7 +3,7 @@ Fitbit offers several models, including the Fitbit Flex 2 which has an updated d
 
 # What Does a Fitbit Do Exactly?
 
-A Fit [https://techidevice.com/bit-watch-review/](Bit Watch) is an activity tracker that monitors your fitness and sleep. Fitbit watches are designed to help motivate you to become more active and live a healthier lifestyle.
+A Fit [Bit Watch](https://techidevice.com/bit-watch-review/) is an activity tracker that monitors your fitness and sleep. Fitbit watches are designed to help motivate you to become more active and live a healthier lifestyle.
 
 ### Basic Features
 
